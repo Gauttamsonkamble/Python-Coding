@@ -11,7 +11,7 @@ y = [10,20,15,30,25]
 
 # create line chart
 
-plt.plot(x,y,label="My Line Chart")
+plt.plot(x,y,label="My Line Chart",marker='o')
 
 plt.show()
 
