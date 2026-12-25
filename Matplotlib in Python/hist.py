@@ -15,4 +15,5 @@ plt.xlabel("Marks")
 
 plt.ylabel("Number of students")
 
+
 plt.show()
