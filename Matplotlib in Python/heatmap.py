@@ -8,13 +8,17 @@ marks = np.array([
     [90,95,88]
 ])
 
+students = ["Rahul","Amit","Priya","Sneha","Raj"]
+
 plt.imshow(marks,cmap="viridis")
+
+
 
 plt.colorbar(label="Marks")
 
 plt.title("Students Marks Heatmap")
 
-plt.xlabel("Subjects")
+plt.xlabel("Subject")
 plt.ylabel("Students")
 
 plt.grid()
